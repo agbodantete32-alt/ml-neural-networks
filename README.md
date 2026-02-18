@@ -389,8 +389,8 @@ Ce projet est sous licence MIT - voir le fichier [LICENSE](LICENSE) pour plus de
 **Tete Innocents AGBODAN**
 
 - LinkedIn : [linkedin.com/in/tete-innocents-agbodan](https://www.linkedin.com/in/tete-innocents-agbodan-085b9b313)
-- GitHub : [github.com/[ton-username]](https://github.com/[ton-username])
-- Email : [ton-email] (optionnel)
+- GitHub : [github.com/[tete-innocents-agbodan]](https://github.com/[ton-username])
+- Email : agbodantete32@gmail.com
 
 ---
 
